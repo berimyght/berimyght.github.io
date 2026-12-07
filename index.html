@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久嗓久久婷婷视频在线 | 久久嗓品牌官方站 - 声音内容平台</title>
+<meta name="description" content="久久嗓久久婷婷视频在线是久久嗓品牌打造的声音内容与视频鉴赏官方平台，提供嗓音训练、声线赏析、视频专题与创作者社区服务。">
+<meta name="keywords" content="久久嗓,久久婷婷视频在线,声音内容,嗓音训练,视频专题">
+<meta property="og:title" content="久久嗓久久婷婷视频在线 | 声音内容与视频鉴赏平台">
+<meta property="og:description" content="久久嗓官方平台，聚合嗓音训练课程、声线赏析、视频专题与创作者社区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3c4be0;
+  --brand-deep:#25309e;
+  --brand-soft:#e7e9ff;
+  --accent:#12b5a4;
+  --accent-soft:#dcf6f2;
+  --ink:#1b1f34;
+  --ink-2:#3d4360;
+  --muted:#6b7191;
+  --line:#dfe2f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,44,110,.10);
+  --shadow-sm:0 4px 14px rgba(35,44,110,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.9vw,2rem)}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(246,247,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;margin-left:auto;flex-wrap:wrap}
+.nav-list a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;font-weight:600}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;outline:none}
+.nav-toggle{margin-left:auto;display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-list{display:none;width:100%;flex-direction:column;margin-left:0;padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-top:.5rem}
+  .nav-list.open{display:flex}
+  .nav-wrap{flex-wrap:wrap}
+}
+
+/* hero */
+.hero{position:relative;padding:3.2rem 0 2.6rem;background:
+  radial-gradient(circle at 12% 18%,rgba(60,75,224,.16),transparent 55%),
+  radial-gradient(circle at 88% 8%,rgba(18,181,164,.16),transparent 50%),
+  linear-gradient(180deg,#fbfbff,#f1f3fc)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.6rem}}
+.hero .eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;box-shadow:var(--shadow-sm)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(60,75,224,.32)}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{border-color:var(--brand)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;right:14px;bottom:14px;background:rgba(255,255,255,.95);border-radius:13px;padding:.6rem .9rem;font-size:.83rem;font-weight:700;color:var(--brand-deep);box-shadow:var(--shadow-sm)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.83rem;letter-spacing:2px;text-transform:uppercase}
+.section-head p{color:var(--muted);margin:.4rem 0 0}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9cff2}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.7rem}
+
+/* media cards */
+.media-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.media-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.media-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.media-body p{color:var(--muted);font-size:.9rem;flex:1}
+.media-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);margin-top:.6rem;flex-wrap:wrap}
+.pill{background:var(--accent-soft);color:#0a7d70;font-weight:700;padding:.1rem .55rem;border-radius:999px;font-size:.75rem}
+.actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.icon-btn{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.82rem;font-weight:600;padding:.32rem .7rem;border-radius:9px;cursor:pointer;transition:all .18s ease}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn.active-accent{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* filter */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.4rem 1rem;font-size:.87rem;font-weight:600;cursor:pointer;transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{flex:1 1 240px;padding:.65rem .9rem;border-radius:11px;border:1px solid var(--line);font-size:.93rem;background:#fff;color:var(--ink)}
+.search-row input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.search-hint{font-size:.85rem;color:var(--muted);margin:-.6rem 0 1.2rem;min-height:1.2em}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* feature list */
+.checklist{list-style:none;padding:0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{content:"";position:absolute;left:0;top:.5em;width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+
+/* table */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ind{transition:transform .2s ease;color:var(--brand);font-weight:900}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--brand-soft);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{content:"";position:absolute;left:-1.86rem;top:.35em;width:.8rem;height:.8rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.timeline strong{color:var(--brand-deep);display:block;font-size:.95rem}
+.timeline span{font-size:.9rem;color:var(--muted)}
+
+/* cta band */
+.cta-band{background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#2a9fd6);color:#fff;border-radius:22px;padding:2.6rem 1.8rem;text-align:center;box-shadow:var(--shadow)}
+.cta-band h2{color:#fff}
+.cta-band p{color:#e6e9ff;max-width:36em;margin-inline:auto}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eef0ff}
+
+/* footer */
+.site-footer{background:#141a33;color:#c3c9e3;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.site-footer a{color:#dfe3ff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid #2a3155;margin-top:2rem;padding-top:1.2rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa2c6}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1b1f34;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(20,26,51,.55);display:none;place-items:center;z-index:110;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;box-shadow:var(--shadow);position:relative}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal-close{position:absolute;right:12px;top:10px;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--muted);line-height:1}
+.modal input,.modal textarea{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;margin-bottom:.8rem;font-family:inherit}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px}
+
+/* back to top */
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:all .25s ease;box-shadow:0 8px 20px rgba(60,75,224,.4);z-index:90}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+
+/* misc */
+.note-box{background:var(--accent-soft);border:1px solid #b9ece4;border-radius:14px;padding:1.2rem 1.4rem;color:#0a5f57;font-size:.94rem}
+.text-muted{color:var(--muted)}
+.center{text-align:center}
+.mt-2{margin-top:1.6rem}
+.small{font-size:.85rem}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="logo-mark">久</span>久久嗓</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#videos">视频专题</a></li>
+        <li><a href="#voice">嗓音课堂</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#journal">声事记录</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">声音内容与视频鉴赏平台</span>
+        <h1 id="hero-title">久久嗓久久婷婷视频在线</h1>
+        <p class="lead">久久嗓是一个围绕声音表达、嗓音养护与视频内容鉴赏的品牌平台。久久嗓久久婷婷视频在线把专业嗓音训练、声线风格解析与创作者视频专题放在同一处，让每一位热爱声音表达的人，都能找到适合自己的练习路径与欣赏方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">进入视频专题</a>
+          <a class="btn btn-ghost" href="#voice">了解嗓音课堂</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>声音专题视频</span></div>
+          <div><strong>36 位</strong><span>签约声线创作者</span></div>
+          <div><strong>4.8 / 5</strong><span>用户内容满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1000&q=70" alt="久久嗓久久婷婷视频在线平台的录音棚声线赏析现场" loading="lazy" width="1000" height="750">
+        <span class="hero-badge">本期声线赏析 · 温暖中音</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="intro-title">久久嗓：把好声音做成可以被理解的内容</h2>
+        <p>久久嗓相信，声音不是天赋的偶然，而是可以拆解、学习与打磨的能力。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>久久嗓成立于声音内容兴起的年代，最初只是一个小型嗓音互助社群：大家把每天的练习录音上传，彼此听、彼此给建议。随着内容逐渐积累，久久嗓慢慢形成了一套围绕「听、析、练、录」的完整方法论，并延伸到视频内容的策划与鉴赏。</p>
+          <p>久久嗓久久婷婷视频在线是这套方法论的集中呈现。平台以视频为主要载体，把声线类型、呼吸方式、咬字颗粒度、情绪层次拆成可观察的片段，再配以系统化的文字解析，让用户不必依赖玄学描述，就能理解一段声音为什么好听、好在哪里。</p>
+          <p>我们不追求夸张的声量，也不鼓励一味模仿。久久嗓更在意的是：声音是否与内容匹配，表达是否真诚，长期练习是否可持续。这种克制的价值取向，是久久嗓所有内容与产品的基本底色。</p>
+        </div>
+        <div>
+          <ul class="checklist">
+            <li><strong>听：</strong>精选声线样本，建立对音色与节奏的判断参照。</li>
+            <li><strong>析：</strong>用可视化的声波、节奏图讲解声音结构。</li>
+            <li><strong>练：</strong>按场景划分的短时训练方案，通勤也能完成。</li>
+            <li><strong>录：</strong>从手机录音到入门麦克风的实用配置建议。</li>
+            <li><strong>享：</strong>创作者专题与社区反馈，让练习被看见。</li>
+          </ul>
+          <div class="note-box mt-2">久久嗓所有训练内容均为日常表达与内容创作服务，强调科学、温和、循序渐进，不涉及任何危险或极端用声方式。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Video Topics</span>
+        <h2 id="videos-title">久久嗓久久婷婷视频在线 · 本期视频专题</h2>
+        <p>按主题筛选，找到与你的声音目标最接近的专题。支持关键词实时搜索。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="videoSearch" placeholder="搜索专题，例如：气息、中音、录音" aria-label="搜索视频专题">
+        <button class="btn btn-ghost" id="searchClear" type="button">清除</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">共 6 个专题</p>
+
+      <div class="filter-bar" role="group" aria-label="视频专题标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="气息" type="button">气息</button>
+        <button class="chip" data-filter="声线" type="button">声线</button>
+        <button class="chip" data-filter="录音" type="button">录音</button>
+        <button class="chip" data-filter="表达" type="button">表达</button>
+      </div>
+
+      <div class="grid-3" id="videoGrid">
+        <article class="media-card" data-tags="气息 声线">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=65" alt="久久嗓视频专题：腹式呼吸与气息稳定训练片段" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="tag">气息 · 06:40</span>
+            <h3>气息的地基：三分钟稳定练习</h3>
+            <p>从横膈膜发力讲到日常坐姿对气息的影响，配一段可跟练的节拍示范，帮助长期伏案人群重建呼吸支点。</p>
+            <div class="media-meta"><span class="pill">跟练</span><span>2026-11-18</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 赞 <span class="like-num">326</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="声线 表达">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=65" alt="久久嗓创作者在录音室解析温暖中音声线的视频画面" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="tag">声线 · 09:12</span>
+            <h3>温暖中音的四个识别特征</h3>
+            <p>用三段真人样本对比，拆解中音区共鸣位置、元音开口度与唇齿松紧，解释为什么有些声音听起来更"近"。</p>
+            <div class="media-meta"><span class="pill">赏析</span><span>2026-11-25</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 赞 <span class="like-num">512</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="录音 气息">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=65" alt="久久嗓平台录屏讲解手机录音降噪设置的视频截图" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="tag">录音 · 07:05</span>
+            <h3>手机录音也能干净：环境与增益</h3>
+            <p>用房间声学小知识替代昂贵设备，讲清楚增益、距离与软装之间的关系，附一份卧室录音布置清单。</p>
+            <div class="media-meta"><span class="pill">干货</span><span>2026-11-10</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 赞 <span class="like-num">288</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="表达 声线">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=65" alt="久久嗓团队成员讨论视频表达节奏与叙事结构的工作场景" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="tag">表达 · 11:30</span>
+            <h3>视频叙事的停顿设计</h3>
+            <p>停顿不是空白，而是引导注意力。以三段不同类型视频为例，分析句末停顿、转折停顿与留白停顿的用法。</p>
+            <div class="media-meta"><span class="pill">创作</span><span>2026-11-28</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 赞 <span class="like-num">431</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="气息 录音">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=65" alt="久久嗓视频专题中展示的便携麦克风与录音接口设备" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="tag">设备 · 08:20</span>
+            <h3>入门麦克风的三条选择线</h3>
+            <p>动圈与电容的差别、指向性怎么选、预算如何分配，用一张对比表帮内容新手快速定下第一支麦克风。</p>
+            <div class="media-meta"><span class="pill">选购</span><span>2026-11-05</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 赞 <span class="like-num">197</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="声线 表达">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=65" alt="久久嗓创作者在自然光下录制口播视频的现场" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <span class="tag">声线 · 10:02</span>
+            <h3>口播镜头前的松弛感从哪来</h3>
+            <p>松弛不是放松不管，而是控制得刚刚好。从肩颈位置到视线落点，梳理六条可立刻上手的小调整。</p>
+            <div class="media-meta"><span class="pill">实操</span><span>2026-12-01</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button">👍 赞 <span class="like-num">604</span></button>
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的专题，试试更换关键词，例如「气息」「声线」「录音」。</div>
+    </div>
+  </section>
+
+  <!-- VOICE CLASS -->
+  <section id="voice" aria-labelledby="voice-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voice Class</span>
+        <h2 id="voice-title">嗓音课堂：从认识自己的声音开始</h2>
+        <p>久久嗓把训练拆成低门槛的小单元，每节不超过十五分钟，适合长期坚持。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">基础篇</span>
+          <h3>先测音域，再谈风格</h3>
+          <p>很多人一开始就模仿喜欢的声线，结果越练越紧。久久嗓建议先做一次简单的音域测试：用舒适音量从低到高逐级发音，记下不费力就能稳定的区间。这个区间才是你的起点，风格应当建立在它之上。</p>
+        </div>
+        <div class="card">
+          <span class="tag">呼吸篇</span>
+          <h3>气息不是憋出来的</h3>
+          <p>长时间说话容易累，多数与呼吸支点偏高有关。可以尝试平躺感受自然腹式呼吸，再带着这种感觉坐起来说话。注意不要刻意鼓腹，重点是让吸气安静、呼气均匀，句子自然就有了支撑。</p>
+        </div>
+        <div class="card">
+          <span class="tag">咬字篇</span>
+          <h3>清晰不等于用力</h3>
+          <p>口播常见的模糊，往往来自唇舌动作不足，而非音量不够。选择五个包含前鼻音与后鼻音的短句慢读，对着镜子观察口型开合，比单纯提高音量更有效。久久嗓的课堂里配有对照音频，方便自查。</p>
+        </div>
+        <div class="card">
+          <span class="tag">节奏篇</span>
+          <h3>语速是内容的一部分</h3>
+          <p>信息密度高的段落放慢，情绪起伏处加快，节奏变化本身就会带来吸引力。可以在稿件上标记三处必须停顿的位置，录制后回听是否自然。久久嗓建议每次只调整一个变量，避免同时改太多。</p>
+        </div>
+        <div class="card">
+          <span class="tag">养护篇</span>
+          <h3>日常用声的温和原则</h3>
+          <p>多喝温水、避免长时间清嗓、在嘈杂环境中减少硬撑音量，这些习惯比临时抱佛脚更重要。连续用声后可以做几分钟轻声哼鸣放松。久久嗓提醒：若嗓音持续不适，应寻求专业医疗意见，而非依赖练习自我修复。</p>
+        </div>
+        <div class="card">
+          <span class="tag">录音篇</span>
+          <h3>回听是进步的捷径</h3>
+          <p>每次练习留一段三十秒的回听，记录三个具体问题与一个优点。一个月后对比早期录音，变化会更清晰。久久嗓的视频专题中提供了统一的回听记录表思路，便于长期追踪。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATORS -->
+  <section id="creators" aria-labelledby="creators-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Creators</span>
+        <h2 id="creators-title">久久嗓的声线创作者们</h2>
+        <p>他们来自不同城市、不同职业，但都在认真对待自己的声音。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">温暖中音 · 城市播客</span>
+          <h3>林序 · 把城市夜晚读给你听</h3>
+          <p>林序在杭州做城市夜读类播客已有三年。她的声线偏低、气声明显，擅长把长句拆成短促的呼吸段落。在久久嗓的视频专题里，她示范了如何在卧室环境下用手机完成一期完整录制，并分享了「录前十分钟不喝冰饮」的小习惯。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button">👍 喜欢 <span class="like-num">214</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn author-btn" type="button" data-author="林序" data-bio="城市夜读播客主理人，专注温暖中音与长句呼吸设计，久久嗓签约创作者。">作者信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">清亮高音 · 知识口播</span>
+          <h3>周映 · 语速与逻辑的平衡术</h3>
+          <p>周映做科技解读类口播，语速偏快但咬字稳定。她的经验是把复杂概念先写成口头语言再录，避免念稿感。在久久嗓的专题中，她拆解了自己如何用停顿标记每一段的分层，让快语速依然可听。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button">👍 喜欢 <span class="like-num">389</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn author-btn" type="button" data-author="周映" data-bio="科技解读口播创作者，长期研究快语速下的咬字清晰度与信息分层表达。">作者信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">醇厚低音 · 纪实叙事</span>
+          <h3>沈阔 · 低音里的画面感</h3>
+          <p>沈阔做纪实类短纪录片解说，音色厚实，擅长在句尾收束出一个稳稳的落点。他强调低音不等于压低喉咙，而是共鸣位置与气息深度的配合。久久嗓的视频中，他展示了同一句话三种共鸣位置的对比。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button">👍 喜欢 <span class="like-num">157</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn author-btn" type="button" data-author="沈阔" data-bio="纪实短片解说创作者，专注低音共鸣与句尾收束的叙事表现力。">作者信息</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">鲜活中高音 · 生活方式</span>
+          <h3>苏晚 · 让日常视频有呼吸</h3>
+          <p>苏晚拍生活方式类视频，声音轻快、尾音上扬。她的方法是录前先读两遍稿子找情绪曲线，再决定哪里留白。在久久嗓的创作者专题里，她分享了自己从念稿到自然表达的三个月转变记录。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button">👍 喜欢 <span class="like-num">276</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn author-btn" type="button" data-author="苏晚" data-bio="生活方式视频创作者，记录从念稿到自然表达的真实练习过程。">作者信息</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journal-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="journal-title">声事记录：久久嗓的内容手记</h2>
+        <p>关于声音、视频与表达方式的观察笔记。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ul class="timeline">
+            <li><strong>2026 年 12 月 · 视频专题月度观察</strong><span>进入年末，久久嗓平台上「日常口播」类专题的观看时长上升明显。我们注意到，用户更愿意重复观看带跟练节拍的片段，而不是单纯讲解型内容。这一变化已纳入下一季度的选题规划。</span></li>
+            <li><strong>2026 年 11 月 · 创作者回访</strong><span>本月的创作者回访中，多位作者提到「回听记录表」帮助他们在三周内改善了句尾拖音问题。久久嗓决定将这一做法整理为公开的练习模板思路，持续更新。</span></li>
+            <li><strong>2026 年 10 月 · 录音科普专栏上线</strong><span>针对大量用户在卧室录音的需求，久久嗓整理了环境降噪、麦克风摆放与增益设置的系列科普，强调用方法替代设备堆叠。</span></li>
+            <li><strong>2026 年 9 月 · 声音养护提示</strong><span>换季期间用声不适的咨询增多。久久嗓在专题中增设养护提示板块，提醒用户在嗓音持续不适时优先寻求专业意见。</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>我们如何挑选视频专题</h3>
+          <p>久久嗓的内容团队每周会收到大量创作者投稿。我们判断一个专题是否合适，主要看三点：是否有明确可复用的方法、是否尊重听者的时间、是否愿意展示练习过程而不只是结果。</p>
+          <p>方法可复用，意味着观众看完能立刻做一次尝试；尊重时间，意味着不靠拖长视频来堆信息；展示过程，意味着愿意承认练习中的反复。久久嗓相信，真实的过程比完美的成品更有参考价值。</p>
+          <p>对于涉及嗓音健康的内容，久久嗓会统一加上温和提示，并避免任何可能引起模仿风险的表述。这也是我们能长期稳定输出内容的原因。</p>
+          <div class="note-box">久久嗓的内容审核遵循「不夸大、不承诺、不替代专业医疗建议」三项原则。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于久久嗓久久婷婷视频在线的常见问题</h2>
+        <p>点击问题展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">久久嗓久久婷婷视频在线主要提供什么内容？<span class="ind">+</span></button>
+          <div class="faq-a">平台聚合声线赏析、气息训练、咬字节奏、录音方法与创作者访谈等视频专题，并配有文字解析与可跟练的小单元。内容面向日常表达与视频创作场景。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没基础的人适合从哪里开始？<span class="ind">+</span></button>
+          <div class="faq-a">建议先从「嗓音课堂」的基础篇与呼吸篇入手，完成一次简单的音域测试，再挑选与自己目标接近的视频专题。每次练习控制在十五分钟内，更容易坚持。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">练习后嗓子不舒服怎么办？<span class="ind">+</span></button>
+          <div class="faq-a">先减少用声、多喝温水并适当休息。久久嗓的所有练习都强调温和与循序渐进，如果不适持续存在，应及时寻求专业医疗意见，不要依赖练习自行处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以向平台投稿自己的视频专题吗？<span class="ind">+</span></button>
+          <div class="faq-a">可以。页面底部的「投稿入口」会打开一份简要表单，填写主题与联系方式即可。内容团队会在一周内给出反馈，重点关注方法是否可复用、过程是否真实。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台会使用我的声音素材吗？<span class="ind">+</span></button>
+          <div class="faq-a">不会未经许可使用。创作者投稿时可在表单中说明素材授权范围，久久嗓仅在获得明确同意后才会在专题中引用。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="cta-title">和久久嗓一起，把声音练成用得上的能力</h2>
+        <p>订阅每周一次的声音手记，获取新上线的视频专题与练习提醒。也可以直接打开投稿入口，把你的练习过程讲给更多人听。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.4rem">
+          <button class="btn btn-primary" id="submitOpen" type="button">打开投稿入口</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / STATS -->
+  <section aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2 id="about-title">久久嗓的基本信息</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card"><h3>内容定位</h3><p>声音表达与视频鉴赏，强调方法可复用、过程真实、语气克制。</p></div>
+        <div class="card"><h3>更新节奏</h3><p>每周新增专题，每月整理一次创作者回访与练习模板思路。</p></div>
+        <div class="card"><h3>合作方式</h3><p>欢迎声线创作者、录音科普作者与生活方式内容团队投稿合作。</p></div>
+        <div class="card"><h3>服务地区</h3><p>以中文内容为主，面向各地中文用户提供视频专题与文字解析。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>久久嗓</h3>
+        <p style="font-size:.9rem;color:#aab2d6">久久嗓久久婷婷视频在线是久久嗓品牌的声音内容与视频鉴赏官方平台，记录声线、气息与表达的每一次练习。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#videos">视频专题</a></li>
+          <li><a href="#voice">嗓音课堂</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#journal">声事记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#intro">品牌介绍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@jiusang.example</li>
+          <li>合作：brand@jiusang.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久嗓 · 声音内容与视频鉴赏平台</span>
+      <span>页面内容为品牌原创整理，转载请联系授权</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorName">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="authorName">作者信息</h3>
+    <p id="authorBio"></p>
+    <p class="small text-muted">久久嗓签约创作者档案，仅展示公开介绍信息。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>告诉我们你想做的视频专题方向，内容团队会在一周内联系你。</p>
+    <form id="submitForm">
+      <input type="text" id="subName" placeholder="你的称呼" required>
+      <input type="email" id="subMail" placeholder="联系邮箱" required>
+      <textarea id="subTopic" rows="3" placeholder="投稿主题与简要说明" required></textarea>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "久久嗓久久婷婷视频在线",
+      "url": "https://www.jiusang.example/",
+      "description": "久久嗓品牌的声音内容与视频鉴赏官方平台，提供声线赏析、气息训练与创作者专题。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "久久嗓",
+      "url": "https://www.jiusang.example/",
+      "description": "久久嗓是围绕声音表达、嗓音养护与视频内容鉴赏的品牌平台。",
+      "email": "hello@jiusang.example"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 视频搜索 + 标签筛选 */
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.media-card'));
+  var searchInput = document.getElementById('videoSearch');
+  var searchHint = document.getElementById('searchHint');
+  var noResult = document.getElementById('noResult');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchClear = document.getElementById('searchClear');
+  var activeTag = 'all';
+
+  function updateVideos(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '') + ' ' +
+                 card.querySelector('.tag').textContent;
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    searchHint.textContent = '共 ' + shown + ' 个专题' + (q ? '，关键词：' + searchInput.value.trim() : '');
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', updateVideos);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-filter') === 'all'); });
+    updateVideos();
+    searchInput.focus();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-filter');
+      updateVideos();
+    });
+  });
+  updateVideos();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var current = parseInt(num.textContent, 10) || 0;
+      var liked = btn.classList.toggle('active');
+      num.textContent = liked ? current + 1 : Math.max(0, current - 1);
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active-accent');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该专题' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorName = document.getElementById('authorName');
+  var authorBio = document.getElementById('authorBio');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      authorName.textContent = btn.getAttribute('data-author') + ' · 创作者档案';
+      authorBio.textContent = btn.getAttribute('data-bio');
+      authorModal.classList.add('show');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('submitOpen').addEventListener('click', function(){
+    submitModal.classList.add('show');
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    submitModal.classList.remove('show');
+    this.reset();
+    showToast('投稿已提交，我们会尽快联系你');
+  });
+
+  /* 通用关闭 */
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask || e.target.hasAttribute('data-close')){
+        mask.classList.remove('show');
+      }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){
+        m.classList.remove('show');
+      });
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('链接已复制，欢迎分享给朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+        </html>
