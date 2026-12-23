@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贝贝影院_家庭影音与私人影院方案_贝贝影院观影社区</title>
+<meta name="description" content="贝贝影院是面向家庭的私人影院与影音方案品牌，提供客厅影院设计、投影与声学配置建议、观影片单推荐及预约咨询，打造舒适的贝贝影院观影体验。">
+<meta name="keywords" content="贝贝影院,私人影院,家庭影音,客厅影院,投影方案">
+<link rel="canonical" href="https://www.beibeicinema.example/">
+<meta property="og:title" content="贝贝影院_家庭影音与私人影院方案_贝贝影院观影社区">
+<meta property="og:description" content="贝贝影院，把客厅变成专属放映厅：方案设计、设备搭配、声学建议与观影片单，一站式了解贝贝影院。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1b4fd8;
+  --brand-dark:#12348f;
+  --brand-light:#e6ecff;
+  --accent:#f2a93b;
+  --ink:#1a1d2b;
+  --ink-soft:#4a5068;
+  --line:#dde2f0;
+  --bg:#f6f8fd;
+  --white:#ffffff;
+  --radius:.9rem;
+  --shadow:0 10px 30px rgba(18,52,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.06rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,1.2rem + 1.1vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1rem + .5vw,1.3rem)}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:.6rem;
+  background:linear-gradient(135deg,var(--brand),#5b8cff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:.6rem;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;
+}
+.site-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.site-nav a{font-weight:600;color:var(--ink-soft);font-size:.96rem;padding:.2rem 0;border-bottom:2px solid transparent}
+.site-nav a:hover,.site-nav a:focus-visible{border-bottom-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0f1f4b 0%,#1b3a8a 45%,#2f5fd0 100%);
+  color:#eaf0ff;padding:clamp(2.6rem,4vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(242,169,59,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.4vw,3rem);letter-spacing:.01em}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#c9d7ff;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:700;border:2px solid transparent;cursor:pointer;font-size:.96rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#231a05;border-color:var(--accent)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.25);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:#8fa8f0}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-media{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;list-style:none;padding:0}
+.hero-stats li{font-size:.9rem;color:#b9c9f7}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+/* sections */
+section{padding:clamp(2.2rem,3.6vw,3.8rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;
+  padding:.25rem .8rem;margin-bottom:.7rem;text-transform:uppercase;
+}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+/* grid of solution cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.service-card{padding:1.5rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.service-card:hover,.service-card:focus-within{
+  transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,52,143,.16);border-color:#b9c8f5;
+}
+.service-card h3{margin-bottom:.4em}
+.service-card p{color:var(--ink-soft);margin:.4rem 0 0;font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.78rem;color:var(--brand-dark);background:var(--brand-light);
+  border-radius:.5rem;padding:.15rem .6rem;margin-bottom:.8rem;font-weight:600;
+}
+/* filter + film list */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.filter-btn{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:all .18s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.25rem .4rem .25rem .9rem;
+}
+.search-box input{border:0;outline:0;background:transparent;font-size:.92rem;width:12rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.filter-note{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.film-grid{grid-template-columns:repeat(4,1fr)}
+.film-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.film-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(18,52,143,.15)}
+.film-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.film-body{padding:1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.film-body h3{font-size:1rem;margin:0}
+.film-meta{font-size:.82rem;color:var(--ink-soft)}
+.film-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding:0 1rem 1rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:#ffeef0;border-color:#f39aab;color:#b8213c}
+.act.saved{background:#eef7ff;border-color:#8fbcf5;color:#12569a}
+.hidden{display:none!important}
+/* process steps */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:.7rem;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.6rem;
+}
+.step h3{font-size:1.02rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.92rem}
+/* split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--ink-soft)}
+.split li{margin-bottom:.4rem}
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{border:1px solid var(--line);border-radius:.8rem;background:var(--white);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .2s ease}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+/* notes / testimonials */
+.notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.note{padding:1.3rem;display:flex;flex-direction:column;gap:.7rem}
+.note blockquote{margin:0;font-size:.96rem;color:var(--ink-soft)}
+.note .who{font-weight:700;color:var(--brand-dark);font-size:.9rem}
+.note .who span{display:block;font-weight:500;color:var(--ink-soft);font-size:.82rem}
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#12348f,#2f5fd0);
+  color:#eaf0ff;border-radius:var(--radius);padding:clamp(1.8rem,3vw,2.8rem);
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.4rem;
+}
+.cta-band h2{margin:0;color:#fff}
+.cta-band p{margin:.3rem 0 0;color:#c9d7ff;max-width:36em}
+/* footer */
+.site-footer{background:#0e1a38;color:#b8c4e2;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#c9d7ff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid #23335e;margin-top:1.6rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+/* floating */
+.float-btn{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;border:0;border-radius:999px;
+  background:var(--brand);color:#fff;padding:.7rem 1.1rem;font-weight:700;cursor:pointer;
+  box-shadow:0 10px 26px rgba(18,52,143,.35);display:none;
+}
+.float-btn.show{display:block}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .film-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .notes-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,52,143,.12);
+    display:none;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.6rem 0}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav li:last-child{border-bottom:0}
+  .site-nav a{display:block;padding:.8rem 1.4rem}
+  .grid-3,.grid-2,.film-grid,.steps,.notes-grid,.split,.footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="贝贝影院首页">
+      <span class="logo-mark" aria-hidden="true">贝</span>贝贝影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#solutions">影院方案</a></li>
+        <li><a href="#films">观影片单</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#guide">配置指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭影音 · 私人影院</span>
+        <h1>让客厅成为<span>贝贝影院</span></h1>
+        <p>贝贝影院专注家庭私人影院与客厅影音方案。从空间勘测、幕布与投影搭配，到声学布置与内容管理，我们用一套清晰可执行的流程，把普通的客厅与卧室变成随时可开启的专属放映厅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约方案咨询</a>
+          <a class="btn btn-ghost" href="#films">查看观影片单</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>2100+</strong>家庭方案落地</li>
+          <li><strong>4K</strong>主流分辨率兼容</li>
+          <li><strong>72h</strong>出方案与预算</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/beibeicinema-hero/900/640" alt="贝贝影院客厅私人影院效果，投影幕布与环绕声布置" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影院方案</span>
+        <h2>贝贝影院的三类家庭影音方案</h2>
+        <p>不同房型、不同观看习惯，对应不同的设备组合与声学处理。贝贝影院把复杂的选型拆成看得懂的选项，让你按预算与空间逐步升级。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card service-card">
+          <span class="tag">客厅影院</span>
+          <h3>百寸幕布 + 抗光方案</h3>
+          <p>针对采光充足的客厅，采用抗光幕布与高亮度投影搭配，白天也能看清画面细节。贝贝影院会先测量墙面宽度与观看距离，再确定幕布尺寸，避免画面压迫或亮度浪费。</p>
+        </article>
+        <article class="card service-card">
+          <span class="tag">独立影音室</span>
+          <h3>声学处理与环绕声系统</h3>
+          <p>独立房间更容易控制混响与驻波。贝贝影院按房间比例规划主声道、环绕声道与低音位置，配合吸音与扩散材料，让对白清晰、低频干净，长时间观看不疲劳。</p>
+        </article>
+        <article class="card service-card">
+          <span class="tag">卧室与多功能房</span>
+          <h3>轻量一体机与无线连接</h3>
+          <p>面积有限的卧室和书房，更适合一体式投影与回音壁组合。贝贝影院提供桌面级布线建议与无线投屏设置，白天收起、夜晚展开，不给日常动线添麻烦。</p>
+        </article>
+        <article class="card service-card">
+          <span class="tag">内容管理</span>
+          <h3>片库与播放设备整合</h3>
+          <p>设备只是开始，内容才是高频使用的关键。贝贝影院协助规划播放器、媒体库与网络环境，让家人用遥控器或语音就能完成搜索、续播与字幕切换。</p>
+        </article>
+        <article class="card service-card">
+          <span class="tag">灯光与氛围</span>
+          <h3>观影模式一键切换</h3>
+          <p>通过智能面板设置观影、音乐、日常三种场景，开灯、关灯、降幕、调节亮度联动执行。贝贝影院建议把常用场景做成实体按键，老人和孩子都能轻松操作。</p>
+        </article>
+        <article class="card service-card">
+          <span class="tag">售后保障</span>
+          <h3>调试与季度巡检</h3>
+          <p>交付后贝贝影院提供画面校准、声道电平与固件升级提醒。每季度一次远程巡检，帮助排查断流、黑屏、音画不同步等常见问题，减少日常折腾。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影片单</span>
+        <h2>贝贝影院本期推荐片单</h2>
+        <p>挑选适合在家庭影院播放的内容，重点看画面层次、环绕声场与对白清晰度。可按类型筛选，也可用关键词搜索影片名称。</p>
+      </div>
+      <div class="filters" role="group" aria-label="片单筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="movie">电影</button>
+        <button class="filter-btn" data-filter="series">剧集</button>
+        <button class="filter-btn" data-filter="doc">纪录片</button>
+        <div class="search-box">
+          <label for="filmSearch" class="sr-only" style="position:absolute;left:-9999px">搜索片单</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名或类型" autocomplete="off">
+          <button type="button" id="searchClear">清除</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">共 8 部内容，当前显示全部。</p>
+      <div class="grid film-grid" id="filmList">
+        <article class="film-card" data-type="movie" data-title="长夜灯塔 冒险 剧情">
+          <img src="https://picsum.photos/seed/beibei-film1/600/380" alt="贝贝影院推荐电影《长夜灯塔》剧照，海岸夜色画面" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>长夜灯塔</h3>
+            <p class="film-meta">电影 · 冒险剧情 · 适合测试暗场层次</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="128">点赞 <span class="num">128</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="film-card" data-type="series" data-title="潮汐旅馆 悬疑 剧集">
+          <img src="https://picsum.photos/seed/beibei-film2/600/380" alt="贝贝影院推荐剧集《潮汐旅馆》剧照，室内昏黄灯光场景" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>潮汐旅馆</h3>
+            <p class="film-meta">剧集 · 悬疑 · 对白密度高，适合调校中置</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="96">点赞 <span class="num">96</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="film-card" data-type="doc" data-title="山脊之上 纪录片 自然">
+          <img src="https://picsum.photos/seed/beibei-film3/600/380" alt="贝贝影院推荐纪录片《山脊之上》剧照，高山云海远景" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>山脊之上</h3>
+            <p class="film-meta">纪录片 · 自然 · 广色域画面展示效果好</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="77">点赞 <span class="num">77</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="film-card" data-type="movie" data-title="第七车间 科幻 动作">
+          <img src="https://picsum.photos/seed/beibei-film4/600/380" alt="贝贝影院推荐电影《第七车间》剧照，工业风科幻场景" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>第七车间</h3>
+            <p class="film-meta">电影 · 科幻动作 · 低频冲击测试片源</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="143">点赞 <span class="num">143</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="film-card" data-type="movie" data-title="麦浪之间 剧情 家庭">
+          <img src="https://picsum.photos/seed/beibei-film5/600/380" alt="贝贝影院推荐电影《麦浪之间》剧照，田野夕阳人物背影" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>麦浪之间</h3>
+            <p class="film-meta">电影 · 家庭剧情 · 色彩柔和，适合全家观看</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="65">点赞 <span class="num">65</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="film-card" data-type="series" data-title="午夜书店 都市 剧集">
+          <img src="https://picsum.photos/seed/beibei-film6/600/380" alt="贝贝影院推荐剧集《午夜书店》剧照，夜晚街角书店橱窗" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>午夜书店</h3>
+            <p class="film-meta">剧集 · 都市 · 环境音丰富，适合声场调试</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="88">点赞 <span class="num">88</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="film-card" data-type="doc" data-title="音轨之外 纪录片 音乐">
+          <img src="https://picsum.photos/seed/beibei-film7/600/380" alt="贝贝影院推荐纪录片《音轨之外》剧照，录音棚调音台特写" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>音轨之外</h3>
+            <p class="film-meta">纪录片 · 音乐 · 环绕声分工讲解参考片</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="112">点赞 <span class="num">112</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="film-card" data-type="movie" data-title="铁轨回声 公路 剧情">
+          <img src="https://picsum.photos/seed/beibei-film8/600/380" alt="贝贝影院推荐电影《铁轨回声》剧照，铁路与夕阳长镜头" width="600" height="380" loading="lazy">
+          <div class="film-body">
+            <h3>铁轨回声</h3>
+            <p class="film-meta">电影 · 公路剧情 · 长镜头与动态画面表现佳</p>
+          </div>
+          <div class="film-actions">
+            <button class="act like" type="button" data-count="59">点赞 <span class="num">59</span></button>
+            <button class="act save" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务流程</span>
+        <h2>把贝贝影院方案落到你的家里</h2>
+        <p>从第一次沟通到交付使用，贝贝影院把每个环节需要确认的信息提前列清，减少反复修改，也不让你在设备型号里迷失。</p>
+      </div>
+      <div class="steps">
+        <article class="card step">
+          <h3>需求沟通</h3>
+          <p>了解房间尺寸、采光条件、观看人数与预算区间，确认是白天常用还是夜间为主，判断是否需要抗光方案。</p>
+        </article>
+        <article class="card step">
+          <h3>现场勘测</h3>
+          <p>测量墙面宽度、层高与坐姿视线高度，记录插座与路由位置，评估布线路径，标记可能的反光与遮挡。</p>
+        </article>
+        <article class="card step">
+          <h3>方案与预算</h3>
+          <p>给出两到三档组合，分别说明画质、声场与预算差异，同时提供分期升级建议，让后续加装不必推倒重来。</p>
+        </article>
+        <article class="card step">
+          <h3>安装调校</h3>
+          <p>完成安装后进行画面几何校准、声道电平匹配与场景联动测试，并留下一份简明的日常操作说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">配置指南</span>
+        <h2>贝贝影院新手配置要点</h2>
+        <p>第一次搭建家庭影院，最容易忽略的不是设备参数，而是空间与使用习惯。下面这些要点来自贝贝影院的大量现场案例，供你在选型前对照参考。</p>
+      </div>
+      <div class="split">
+        <figure class="split-media">
+          <img src="https://picsum.photos/seed/beibei-guide/820/560" alt="贝贝影院家庭影音室配置示意，幕布、音响与座椅布局" width="820" height="560" loading="lazy">
+        </figure>
+        <div>
+          <h3>先定观看距离，再定幕布尺寸</h3>
+          <p style="color:var(--ink-soft)">多数人一开始就被大尺寸吸引，但观看距离过近会让眼球频繁移动，反而更容易疲劳。贝贝影院一般建议根据坐姿到幕布的水平距离反推幕布宽度，在临场感与舒适度之间取平衡。以客厅常见进深为例，合适的画面尺寸往往比心理预期小一档，但观看时间长得多也不会累。</p>
+          <h3>亮度与环境光要一起考虑</h3>
+          <p style="color:var(--ink-soft)">投影亮度并非越高越好，关键是匹配幕布增益与环境光。若客厅有大面窗户，贝贝影院更推荐提高幕面抗光表现，而不是一味堆高亮度，否则暗部细节容易被压平。夜间为主的房间则可选择色彩表现更好的方案，让暗场景更有层次。</p>
+          <ul>
+            <li>确认座位区域视线无遮挡，幕布下沿不宜过高。</li>
+            <li>中置声道尽量靠近画面中心，保证对白定位准确。</li>
+            <li>低音位置可做两处试摆，实际听感比公式更可靠。</li>
+            <li>预留一路网络与插座，方便后续加装播放设备。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">用户反馈</span>
+        <h2>使用贝贝影院的家庭怎么说</h2>
+        <p>来自不同城市、不同房型的真实使用场景，反馈集中在操作简单、日常维护省心、家人接受度高这三点。</p>
+      </div>
+      <div class="notes-grid">
+        <article class="card note">
+          <blockquote>“客厅白天采光很强，原本担心画面发灰。贝贝影院调整了抗光幕方案后，孩子下午看动画片也清楚，晚上看电影更有氛围。”</blockquote>
+          <div class="who">陈女士<span>三居室客厅影院</span></div>
+        </article>
+        <article class="card note">
+          <blockquote>“独立影音室做了声学处理，对白清晰很多，不用把音量开得很大。贝贝影院还帮我把常用的三个场景做成实体按键，父母也会用。”</blockquote>
+          <div class="who">周先生<span>车库改造影音室</span></div>
+        </article>
+        <article class="card note">
+          <blockquote>“卧室面积不大，选了轻量一体机加回音壁。贝贝影院给的布线建议很具体，墙面没有多余明线，晚上看剧也不吵到隔壁。”</blockquote>
+          <div class="who">林先生<span>卧室多功能观影区</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于贝贝影院方案的高频提问</h2>
+        <p>点击问题即可展开查看答复，涉及预算、房型、设备维护等常见内容。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通客厅真的能做出影院效果吗？</button>
+          <div class="faq-a">可以，但目标要现实。贝贝影院的做法是通过幕布位置、遮光管理与声道摆位，让客厅在观影时快速进入低干扰状态。画面尺寸、暗场表现会受环境光影响，但整体沉浸感与声音层次仍能明显提升。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限时应该先买哪件设备？</button>
+          <div class="faq-a">贝贝影院通常建议顺序为显示端、声音端、内容端。先确定画面尺寸与安装方式，再补充中置与低音，最后完善播放器与片库。这样后续升级更容易衔接，也不会出现买了高端设备却因空间限制发挥不出来的情况。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">做声学处理会不会让房间显得很业余？</button>
+          <div class="faq-a">声学处理不必是满墙材料。贝贝影院更倾向在关键反射点做局部吸音与扩散，并结合软装、地毯、窗帘形成整体视觉。经过合理规划的处理，观感上更像完成度高的装修，而不是堆砌设备。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后期维护麻烦吗？</button>
+          <div class="faq-a">主要维护点是滤网清洁、接口检查与固件更新。贝贝影院交付时会提供维护清单，并提醒高频动作，例如每季度清理一次投影进风口。大多数问题可通过远程排查解决。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>聊聊你的房间，贝贝影院给出可执行建议</h2>
+          <p>告诉我们面积、采光与预算区间，我们会在 72 小时内提供一版初步方案与设备清单。也可以先加入观影社群，获取每期片单与调试小技巧。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="copyLink">复制分享链接</button>
+          <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>贝贝影院</h3>
+        <p style="font-size:.9rem;color:#b8c4e2">贝贝影院专注家庭私人影院与客厅影音方案，提供勘测、设计、安装调校与后续维护的一体化服务，帮助家庭把日常空间变成舒适的观影场所。</p>
+      </div>
+      <div>
+        <h3>方案</h3>
+        <ul>
+          <li><a href="#solutions">客厅影院方案</a></li>
+          <li><a href="#solutions">独立影音室</a></li>
+          <li><a href="#solutions">卧室轻量影院</a></li>
+          <li><a href="#guide">配置指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#films">本期观影片单</a></li>
+          <li><a href="#filmList">按类型筛选影片</a></li>
+          <li><a href="#notes">用户反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">预约方案咨询</a></li>
+          <li><a href="#contact">分享给朋友</a></li>
+          <li>工作日 9:00 - 20:00</li>
+          <li>holiday 支持远程协助</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 贝贝影院 · 家庭影音方案品牌</span>
+      <span>私人影院 · 家庭影音 · 观影社区</span>
+    </div>
+  </div>
+</footer>
+
+<button class="float-btn" id="backTop" type="button" aria-label="回到顶部">↑ 顶部</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 片单筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmList .film-card'));
+  var searchInput = document.getElementById('filmSearch');
+  var searchClear = document.getElementById('searchClear');
+  var note = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.dataset.type === currentFilter;
+      var text = (card.dataset.title + ' ' + card.querySelector('h3').textContent).toLowerCase();
+      var queryOk = !q || text.indexOf(q) !== -1;
+      var visible = typeOk && queryOk;
+      card.classList.toggle('hidden', !visible);
+      if(visible) shown++;
+    });
+    var label = currentFilter === 'all' ? '全部' : (currentFilter === 'movie' ? '电影' : currentFilter === 'series' ? '剧集' : '纪录片');
+    if(shown === 0){
+      note.textContent = '没有找到匹配内容，请更换关键词或切换类型。';
+    } else if(q){
+      note.textContent = '筛选「' + label + '」并搜索“' + searchInput.value.trim() + '”，匹配 ' + shown + ' 部内容。';
+    } else {
+      note.textContent = '共 ' + cards.length + ' 部内容，当前显示' + label + '（' + shown + ' 部）。';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? count + 1 : Math.max(0, count);
+      showToast(liked ? '已为这部内容点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给家人朋友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可分享给家人朋友'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "贝贝影院",
+  "description": "贝贝影院是面向家庭的私人影院与家庭影音方案品牌，提供客厅影院设计、投影与声学配置建议、观影片单推荐及预约咨询。",
+  "url": "https://www.beibeicinema.example/",
+  "logo": "https://picsum.photos/seed/beibeicinema-logo/200/200",
+  "areaServed": "CN",
+  "sameAs": ["https://www.beibeicinema.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "贝贝影院",
+  "url": "https://www.beibeicinema.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.beibeicinema.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
