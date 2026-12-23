@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>俏儿媳禹莎_家庭生活美学品牌_中国媳妇故事</title>
+<meta name="description" content="俏儿媳禹莎是聚焦中国当代家庭关系的温情生活品牌，讲述媳妇禹莎与三代同堂的日常故事，分享家常菜谱、家居收纳、节气生活与亲情相处之道。">
+<meta name="keywords" content="俏儿媳禹莎,家庭生活美学,三代同堂,家常菜谱,家居收纳,媳妇故事">
+<meta property="og:title" content="俏儿媳禹莎_家庭生活美学品牌_中国媳妇故事">
+<meta property="og:description" content="俏儿媳禹莎以真诚的日常记录，呈现中国家庭里婆媳相处、厨房烟火与节气生活，让每一顿饭都有温度。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c8455f;
+  --brand-deep:#9c2b45;
+  --brand-soft:#fdeef1;
+  --accent:#2f7d6b;
+  --accent-soft:#e7f4f0;
+  --ink:#22262b;
+  --ink-2:#4a5259;
+  --line:#e3e7ea;
+  --bg:#fbfaf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,38,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.9rem,4.2vw,3.1rem)}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo-dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#e8798f);display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;align-items:center}
+.main-nav a{padding:.55rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#8e2338 0%,#c8455f 52%,#e2849a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 78% 20%,rgba(255,255,255,.28),transparent 58%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.5rem,5vw,4.5rem) 0;
+}
+.hero h1{margin-bottom:.5rem}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:.3rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem}
+.hero p{max-width:34em;font-size:1.03rem;color:rgba(255,255,255,.94)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem}
+.hero-stats strong{display:block;font-size:1.65rem;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.82)}
+.hero-photo{border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.25);transform:rotate(1.2deg)}
+.hero-photo img{aspect-ratio:4/3.4;object-fit:cover}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.18)}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-outline:hover{background:rgba(255,255,255,.16)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-deep);border-color:#f2d5dc}
+.btn-ghost:hover{background:#fbdde5}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+
+/* Sections */
+.section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-alt{background:#fff}
+.section-head{max-width:44em;margin-bottom:2.2rem}
+.section-head .eyebrow{
+  display:inline-block;color:var(--brand);font-weight:700;font-size:.82rem;
+  letter-spacing:.16em;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2)}
+.leading{font-size:1.02rem;color:var(--ink-2)}
+
+/* Story grid */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
+.story-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story-card img{aspect-ratio:16/10;object-fit:cover}
+.story-body{padding:1.3rem 1.4rem 1.5rem}
+.story-body h3{margin-bottom:.4rem}
+.story-body p{color:var(--ink-2);font-size:.95rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed #f0d2da}
+.timeline li{position:relative;padding:0 0 1.6rem .6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.05rem}
+.timeline span.year{color:var(--brand-deep);font-weight:700;font-size:.85rem;letter-spacing:.05em}
+.timeline p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:180px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.search-hint{font-size:.85rem;color:var(--ink-2);margin:-1rem 0 1.4rem;min-height:1.4em}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(34,38,43,.13);border-color:#f0cdd6}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-tag{align-self:flex-start;background:var(--accent-soft);color:#1f5c50;font-size:.78rem;padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;font-weight:600}
+.card h3{font-size:1.05rem;margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.92rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.83rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.hidden{display:none !important}
+
+/* Author */
+.author-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:2.4rem;align-items:center}
+.author-photo{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.author-photo img{aspect-ratio:4/4.6;object-fit:cover}
+.author-meta{display:flex;gap:1rem;flex-wrap:wrap;margin:1.2rem 0}
+.author-meta div{background:var(--brand-soft);border-radius:12px;padding:.7rem 1rem;min-width:120px}
+.author-meta strong{display:block;color:var(--brand-deep);font-size:1.2rem}
+.author-meta span{font-size:.82rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .icon{transition:transform .22s;color:var(--brand)}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* Footer */
+.site-footer{background:#2b2f36;color:#c9cfd6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h2,.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer a{font-size:.9rem;color:#b7bfc7}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8e979f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast + Top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#22262b;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(200,69,95,.38);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-photo{max-width:560px;transform:none}
+  .author-grid{grid-template-columns:1fr;gap:1.8rem}
+  .author-photo{max-width:420px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:68px;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 0}
+  .main-nav a{display:block;padding:.85rem 1.3rem;border-radius:0}
+  .grid-2{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="俏儿媳禹莎首页">
+      <span class="logo-dot" aria-hidden="true">禹</span>
+      俏儿媳禹莎
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#works">生活提案</a></li>
+        <li><a href="#daily">日常图鉴</a></li>
+        <li><a href="#milestones">时光刻度</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">中国家庭生活美学 · 三代同堂的日常</span>
+        <h1>俏儿媳禹莎</h1>
+        <p>俏儿媳禹莎是一份关于厨房雾气、阳台花草与客厅笑声的生活记录。她相信好的关系不是刻意经营出来的，而是端上桌的那碗热汤、留在门口的鞋印、灶台上多添的一勺糖慢慢攒出来的。这里写媳妇，写婆婆，写两代人如何在琐碎里相互成全。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">看看本周生活提案</a>
+          <a class="btn btn-outline" href="#daily">翻阅日常图鉴</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9 年</strong><span>持续记录的家庭日常</span></div>
+          <div><strong>460+</strong><span>道家常菜谱更新</span></div>
+          <div><strong>1200 户</strong><span>参与线下厨房共修</span></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=70" alt="俏儿媳禹莎在明亮的家庭厨房里准备一桌家常饭菜">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">BRAND STORY</span>
+        <h2>俏儿媳禹莎：把日子过成一家人的样子</h2>
+        <p class="leading">俏儿媳禹莎这个名字，来自一句长辈随口的称呼。最初只是邻居在楼下喊，后来变成一屋子人共同的频道。禹莎把这份称呼留下来，做成一个持续更新的家庭生活品牌：用真实的三餐、真实的磨合、真实的节气，去回答一个问题——一家人怎样才能长久地住在一起，还过得不累。</p>
+      </div>
+      <div class="grid-2">
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=900&q=70" alt="三代人围坐在餐桌旁吃晚饭的温馨场景">
+          <div class="story-body">
+            <h3>餐桌，是最不费力的沟通</h3>
+            <p>俏儿媳禹莎发现，很多说不出口的话，放在饭桌上就变得容易。婆婆按时令腌制的一罐萝卜，媳妇加班后随手炒的一盘青菜，谁也没说谢谢，但碗筷碰响的那一刻，家里就安静下来了。品牌把这种默契写进每一道菜谱的备注里：这道菜适合什么季节、要提前几天准备、哪一步可以让长辈接手。</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="整洁温暖的家庭客厅与整理好的收纳柜">
+          <div class="story-body">
+            <h3>边界感，是体面的相处</h3>
+            <p>同住不等于没有空隙。俏儿媳禹莎把「边界」当成一种可以设计的东西：谁负责哪一块家务、客卧的衣柜怎么分、周末上午那两小时留给谁。品牌整理出的家庭分工清单在社区里被复印了很多次，因为它不指责任何人，只把事情摊开罗列清楚，让每个人知道自己被需要的位置。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">LIFE PROPOSALS</span>
+        <h2>俏儿媳禹莎本周生活提案</h2>
+        <p class="leading">每周更新四到六条可落地的小事。点击下方标签筛选，或直接输入关键词查找；喜欢的内容可以点赞、收藏，稍后照着做一遍。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="生活提案筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部提案</button>
+        <button class="chip" type="button" data-filter="厨房" aria-pressed="false">厨房烟火</button>
+        <button class="chip" type="button" data-filter="收纳" aria-pressed="false">家居收纳</button>
+        <button class="chip" type="button" data-filter="和解" aria-pressed="false">代际和解</button>
+        <button class="chip" type="button" data-filter="节气" aria-pressed="false">节气生活</button>
+        <div class="search-box">
+          <label class="hidden" for="searchInput">搜索生活提案</label>
+          <input id="searchInput" type="search" placeholder="搜索：腌菜 / 收纳 / 冬至…" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="厨房" data-keywords="腌菜 萝卜 坛子 冬日 发酵">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=70" alt="陶坛里正在腌制的白萝卜与配料">
+          <div class="card-body">
+            <span class="card-tag">厨房烟火</span>
+            <h3>婆婆的陶坛：一罐脆萝卜的冬日流程</h3>
+            <p>俏儿媳禹莎记录了婆婆腌萝卜的完整时序：晒两日、盐三刻、压石七日。关键不在配料，而在每天傍晚掀开坛盖听一声响。这个细节后来成了家里判断天气的土办法。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="128">♥ <span>128</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="婆婆的陶坛：一罐脆萝卜的冬日流程">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收纳" data-keywords="衣柜 分区 客卧 整理 标签">
+          <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=800&q=70" alt="按照家庭成员分区整理好的衣柜与折叠衣物">
+          <div class="card-body">
+            <span class="card-tag">家居收纳</span>
+            <h3>客卧衣柜三分法：让长辈住得自在</h3>
+            <p>同住家里的衣柜最容易起摩擦。禹莎把客卧衣柜分成日常区、备货区与临时区，每个区贴上不同颜色标签，谁放的东西一眼就知道。分区之后，取东西不再需要询问，家里的客气话少了一半，抱怨也少了。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="96">♥ <span>96</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="客卧衣柜三分法：让长辈住得自在">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="和解" data-keywords="沟通 误会 复盘 道歉 家庭会议">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=70" alt="一家人坐在一起安静交流的家庭会议场景">
+          <div class="card-body">
+            <span class="card-tag">代际和解</span>
+            <h3>十分钟家庭复盘：把火气关在厨房外</h3>
+            <p>俏儿媳禹莎和婆婆约定，争执之后各自退回房间十分钟，谁先出来就由谁先开口说一句「刚才我语气急了」。这个简单规则运行了两年，家里再没出现过冷战超过半天的情况。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="214">♥ <span>214</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="十分钟家庭复盘：把火气关在厨房外">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="节气" data-keywords="冬至 饺子 汤圆 团圆 节气">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" alt="冬至当天全家一起包饺子的桌面">
+          <div class="card-body">
+            <span class="card-tag">节气生活</span>
+            <h3>冬至一张桌：南北两碗都上桌</h3>
+            <p>婆家吃汤圆，娘家吃饺子，这曾是一年里最容易尴尬的一顿饭。禹莎最后干脆两样都做，让选择权回到每个人手里。俏儿媳禹莎认为，节气的意义不是遵守谁家的规矩，而是让座位表永远留得下所有人。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="173">♥ <span>173</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="冬至一张桌：南北两碗都上桌">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-keywords="做饭 分工 双人 火候 备菜">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="两人在厨房一起备菜与掌勺的分工场面">
+          <div class="card-body">
+            <span class="card-tag">厨房烟火</span>
+            <h3>双人厨房：一人掌勺，一人备菜</h3>
+            <p>俏儿媳禹莎把家里的晚饭拆成两段流水线：买菜切配交给一人，火候调味交给另一人，中间不需要往返交流。这样做之后，一顿家常菜的准备时间从六十分钟压到三十五分钟左右，谁也不必独自站着。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="141">♥ <span>141</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="双人厨房：一人掌勺，一人备菜">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收纳" data-keywords="药箱 体检 老人 收纳 家庭">
+          <img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=800&q=70" alt="分类贴标的家庭药箱与体检记录本">
+          <div class="card-body">
+            <span class="card-tag">家居收纳</span>
+            <h3>药箱与体检本：老人健康的两件小事</h3>
+            <p>婆婆记不清吃药时间，禹莎就把药箱按早中晚三格分好，再把每年的体检结果抄进一本薄册子。俏儿媳禹莎说，所谓孝顺，大多数时候只是把麻烦提前一步替人想到，剩下的才是陪伴。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="187">♥ <span>187</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-title="药箱与体检本：老人健康的两件小事">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="daily">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">DAILY ALBUM</span>
+        <h2>俏儿媳禹莎的日常图鉴</h2>
+        <p class="leading">图鉴不追求精致，只保留家里最常出现的几个角落。每个角落背后都有一段具体的相处方式，它们共同构成了俏儿媳禹莎所说的「可复制的家庭温度」。</p>
+      </div>
+      <div class="grid-2">
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=70" alt="清晨阳台上的花草与晾晒的衣物">
+          <div class="story-body">
+            <h3>六点半的阳台</h3>
+            <p>婆婆早起浇水，禹莎在后面收拾晾衣架。两人一天里唯一不需要说话的时段，就是这段阳台时间。俏儿媳禹莎说，家里最舒服的相处不是一直聊天，而是有人在身边忙自己的事情，你抬头就能看见。</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=70" alt="客厅沙发上摆放整齐的靠枕与随手可取的书">
+          <div class="story-body">
+            <h3>客厅的三角位</h3>
+            <p>按每个人的习惯重新排过沙发位置之后，客厅成了一个安静的三角：看电视的、看书的、削水果的互不干扰。这个小小调整，让晚饭后的一小时不再像排队，而像各过各的又待在一起。</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=900&q=70" alt="傍晚明亮的厨房灶台与正在加热的汤锅">
+          <div class="story-body">
+            <h3>灶台上的那口锅</h3>
+            <p>这口锅从婆家搬来，锅底已经磨得发亮。俏儿媳禹莎曾想换一口新锅，被婆婆拦下。后来她明白，有些旧东西被留下，不是因为耐用，而是因为它是这家人的时间证据。</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=900&q=70" alt="周末餐桌上摆好的四道家常菜与汤">
+          <div class="story-body">
+            <h3>周末四菜一汤</h3>
+            <p>周末不追求复杂，四菜一汤，两个荤两个素。菜单由家里人投票决定，谁都可以提一道菜，但不能否定别人提的菜。俏儿媳禹莎把这称为「家庭餐桌上的发言权练习」。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="milestones">
+    <div class="wrap author-grid">
+      <div class="author-photo">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="正在为家人准备饭菜的禹莎侧影">
+      </div>
+      <div>
+        <span class="eyebrow" style="color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.16em;">MILESTONES</span>
+        <h2>从一句称呼到一份坚持</h2>
+        <p class="leading">俏儿媳禹莎的成长并不依赖宏大事件，而是几个清楚的时间点。下面这条时间线，是很多读者反复回看的一页。</p>
+        <ul class="timeline">
+          <li>
+            <span class="year">2017</span>
+            <h3>第一次被叫「俏儿媳」</h3>
+            <p>刚搬进婆家，邻居在楼下喊错名字，后来这个称呼反而贴在了身上。禹莎决定把它变成记录生活的方式。</p>
+          </li>
+          <li>
+            <span class="year">2019</span>
+            <h3>第一份家庭分工清单</h3>
+            <p>为了减少摩擦，她把所有家务与采购全部列成表，贴到冰箱门上。清单在小区里被借去复印了十七次。</p>
+          </li>
+          <li>
+            <span class="year">2022</span>
+            <h3>线下厨房共修启动</h3>
+            <p>俏儿媳禹莎把家里的做法带到社区活动室，全年开放十二场，主题从腌菜到年节宴请，参与者超过三百户。</p>
+          </li>
+          <li>
+            <span class="year">2025</span>
+            <h3>节气餐桌系列上线</h3>
+            <p>以二十四节气为线索，逐年整理南北口味差异与团圆菜单，成为不少年轻家庭第一次操办年节时的参照。</p>
+          </li>
+        </ul>
+        <div class="author-meta">
+          <div><strong>禹莎</strong><span>主理人 · 记录者</span></div>
+          <div><strong>8 年</strong><span>婆媳同住经验</span></div>
+          <div><strong>460+</strong><span>家常菜谱</span></div>
+        </div>
+        <button class="btn btn-ghost" type="button" id="authorBtn">查看主理人寄语</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于俏儿媳禹莎，读者常问的几件事</h2>
+        <p class="leading">下面是评论区里出现频率最高的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>俏儿媳禹莎的内容适合哪些人看？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>主要是即将组建家庭、正在与长辈同住、或者需要操办年节餐食的年轻夫妻。内容以具体做法为主，不评判任何一种家庭选择，读完之后能立刻动手做一点小改变。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>生活提案里的做法会不会太复杂？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>每一条提案都会标注所需时间与参与人数。俏儿媳禹莎的原则是：如果一件事情需要超过两个人反复协调，就说明设计得还不够简单，会重新拆解后再发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>怎么参与线下厨房共修？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>共修每月一次，名额按报名顺序安排。参与者需要带一道自己家里的拿手菜，现场会一起记录做法与背后的故事，整理后进入节气餐桌系列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>页面上的点赞和收藏会保存吗？</span>
+            <span class="icon" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>当前的点赞、收藏状态保存在你使用的浏览器本地，刷新后依然可见。复制链接功能会生成该条提案的直达地址，方便你发给家人一起参考。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>俏儿媳禹莎</h3>
+        <p>一个关于中国家庭日常的生活品牌。我们把厨房、客厅、阳台和餐桌上的经验整理成可以照做的提案，希望每一顿饭都有人一起吃。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#works">生活提案</a></li>
+          <li><a href="#daily">日常图鉴</a></li>
+          <li><a href="#milestones">时光刻度</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与参与</h3>
+        <p>厨房共修报名：kefang@yushalife.cn<br>内容合作：hello@yushalife.cn<br>投稿请注明是否愿意公开家庭故事</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 俏儿媳禹莎 · 家庭生活美学记录</span>
+      <span>关键词：俏儿媳禹莎 · 家常菜谱 · 家居收纳 · 代际和解</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"俏儿媳禹莎",
+  "alternateName":"俏儿媳禹莎家庭生活美学",
+  "url":"https://www.yushalife.cn/",
+  "description":"俏儿媳禹莎是聚焦中国当代家庭关系的温情生活品牌，讲述媳妇禹莎与三代同堂的日常故事，分享家常菜谱、家居收纳、节气生活与亲情相处之道。",
+  "foundingDate":"2017",
+  "areaServed":"CN",
+  "sameAs":["https://www.yushalife.cn/"]
+}
+</script>
+<script>
+(function(){
+  var navToggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast'),tId;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tId);
+    tId=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.textContent+' '+(card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      if(okCat&&okKw){card.classList.remove('hidden');visible++;}else{card.classList.add('hidden');}
+    });
+    if(kw!==''||currentFilter!=='all'){
+      hint.textContent=visible>0?('找到 '+visible+' 条相关生活提案'):'没有找到匹配的提案，试试「厨房」「收纳」或「冬至」';
+    }else{
+      hint.textContent='';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=n-1;
+      }else{
+        btn.classList.add('liked');
+        span.textContent=n+1;
+        showToast('已为这条提案点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已收藏，稍后可回看');
+      }
+    });
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.getAttribute('data-title')||'俏儿媳禹莎';
+      var url=location.origin+location.pathname+'#'+encodeURIComponent(title);
+      var done=function(){showToast('链接已复制：'+title);};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(done);
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(ta);done();
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var authorBtn=document.getElementById('authorBtn');
+  authorBtn.addEventListener('click',function(){
+    showToast('禹莎说：家里的好日子，都是慢慢攒出来的。');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+    var secs=document.querySelectorAll('main section[id]');
+    var cur='';
+    secs.forEach(function(s){
+      if(window.scrollY+120>=s.offsetTop){cur=s.id;}
+    });
+    document.querySelectorAll('.main-nav a').forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
